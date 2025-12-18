@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -59,3 +60,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# Z-mart_app-DB
+A web-based administration system designed to manage the Z-mart online store efficiently. This admin panel allows administrators to manage products, categories, orders, users, and transactions, as well as monitor sales data through a structured and intuitive interface to support smooth store operations.
+>>>>>>> e264c2bf408f02b4aa8c9182f53086dce9e0940c
